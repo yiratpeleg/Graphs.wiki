@@ -15,10 +15,11 @@ There is get method and set methot for each feature.
 There is toString method to print the node.
 
 An example of node from the class:
+
 Node:
-key = 1
-tag = 1 if we pass on thiss node else 0.
-weight = 7 (it's mean that from the source to this node cost 7 to get).
-location = (0,0,0) (it's mean that x=0 & y=0 & z=0).
+* key = 1
+* tag = 1 if we pass on thiss node else 0.
+* weight = 7 (it's mean that from the source to this node cost 7 to get).
+* location = (0,0,0) (it's mean that x=0 & y=0 & z=0).
 
 Note: the key of the node does not depend on the user. This is automatically determined by the system.
