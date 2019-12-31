@@ -1,1 +1,1 @@
-bo
+![](https://www.waze.com/he/wiki/images/9/96/WikiBanner.png)
