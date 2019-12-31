@@ -9,9 +9,9 @@ This class build single edge.
 
 In order to build Edge there is some constructor:
 
-Defult constructor - the user just need to declare about the edge without else parameters.
-Constructor that get Src, Dest, Weight - the user need to give the key of the node source and the destination node, the weight that cost to pass on this edge.
-Copy constructor - the user need to give edge for copy.
+**Defult constructor** - the user just need to declare about the edge without else parameters.
+**Constructor that get Src, Dest, Weight** - the user need to give the key of the node source and the destination node, the weight that cost to pass on this edge.
+**Copy constructor** - the user need to give edge for copy.
 
 There is get method and set methot for each feature. There is toString method to print the edge.
 
