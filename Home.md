@@ -2,7 +2,7 @@
 
 # **Welcome to the Graphs wiki!**
 
-In our graph yo can figure out the way that waze work today.
+In our graph you can figure out the way that waze work today.
 
 The algoritem deal with the basic steps of the thoght about navigation in graph from source's point to the destination.
 
